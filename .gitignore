@@ -1,0 +1,28 @@
+# Java builds and local JDBC driver
+*.class
+/bin/
+/out/
+/lib/*.jar
+*.log
+
+# Editor and generated tooling
+/.vscode/
+/.github/modernize/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local settings and simulator data
+.env
+.env.*
+*.local
+*.properties
+/balance.txt
+/transaction.txt
+/history.txt
+/balace.txt
+
+# Early console prototypes and one-off tests
+/ATMminiProject.java
+/BankAccount.java
+/TestAccount.java
